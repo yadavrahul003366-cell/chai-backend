@@ -1,0 +1,19 @@
+{
+  "name": "chai-and-backend",
+  "version": "1.0.0",
+  "description": "a backend at chai aur code",
+  "type":"module",
+  "keywords": [
+    "java",
+    "script",
+    "backend",
+    "chai"
+  ],
+  "license": "ISC",
+  "author": "rahul",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js"
+  }
+}
